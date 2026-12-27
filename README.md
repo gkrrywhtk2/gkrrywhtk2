@@ -1,8 +1,12 @@
 ## 김승기　<sub>Unity 클라이언트 프로그래머</sub>
 
-- **슛슛 히어로**　[Google Play](https://play.google.com/store/apps/details?id=com.komopirates.shootshoothero&hl=ko) · [메모리 할당 추적](https://github.com/gkrrywhtk2/ShootShootHero-Portfolio/blob/main/Performance/MemoryOptimization.md) · [부하 테스트 결과](https://github.com/gkrrywhtk2/ShootShootHero-Portfolio/blob/main/Performance/Results.md) · [통신 장애 시 결제 복구](https://github.com/gkrrywhtk2/ShootShootHero-Portfolio/blob/main/Mobile/Purchases.md)
-- **AI Farm**　[Steam 앞서 해보기](https://store.steampowered.com/app/4635750/AI_Farm/) · [자연어 명령 처리](https://github.com/gkrrywhtk2/AI-Farm-Portfolio/blob/main/Commands.md) · [타일 선택 C# 예제](https://github.com/gkrrywhtk2/AI-Farm-Portfolio/blob/main/Examples/PlantTarget.cs)
-- **햄스런**　[Google Play](https://play.google.com/store/apps/details?id=com.MaindiStudio.HamsRun&hl=ko) · [착지와 버튼 입력 순서](https://github.com/gkrrywhtk2/HamsRun-Portfolio/blob/main/Docs/JumpAndGlide.md) · [입력 처리 C# 예제](https://github.com/gkrrywhtk2/HamsRun-Portfolio/blob/main/Examples/JumpAndGlide.cs)
+<p align="center">
+<a href="https://youtu.be/mg9Le6verME"><img src="https://i.ytimg.com/vi/mg9Le6verME/mqdefault.jpg" width="32%" alt="슛슛 히어로 플레이 영상"></a>
+<a href="https://youtu.be/RF02CnU2B5o"><img src="https://i.ytimg.com/vi/RF02CnU2B5o/mqdefault.jpg" width="32%" alt="AI Farm 플레이 영상"></a>
+<a href="https://youtu.be/5zBNPXDAhQU"><img src="https://i.ytimg.com/vi/5zBNPXDAhQU/mqdefault.jpg" width="32%" alt="햄스런 플레이 영상"></a>
+<br>
+<sub>이미지를 누르면 각 게임의 플레이 영상을 볼 수 있습니다.</sub>
+</p>
 
 
 ### 학력과 활동
