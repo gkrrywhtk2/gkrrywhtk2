@@ -1,8 +1,8 @@
 ## 김승기　<sub>Unity 클라이언트 프로그래머</sub>
 
-어떤 조작이 재미있을지 고민하고, 떠올린 아이디어를 Unity와 C#으로 직접 구현해 보는 걸 좋아합니다.
+어떤 조작이 재미있을지 고민하고, Unity와 C#으로 직접 구현해 보는 걸 좋아합니다.
 
-**세 편의 게임을 출시했습니다.** 두 편은 팀장 겸 클라이언트 개발자로 참여해 기획자, 아티스트와 게임의 방향을 정하고 개발 일정을 조율했습니다. 지금은 혼자 기획하고 개발한 모바일 게임을 운영하고 있습니다.
+지금까지 **게임 세 편을 출시했습니다.** 두 편은 팀장 겸 클라이언트 개발자로 참여해 기획자, 아티스트와 게임의 방향을 정하고 개발 일정을 조율했습니다. 지금은 혼자 기획하고 개발한 모바일 게임을 운영하고 있습니다.
 
 ### 학력과 활동
 
@@ -16,16 +16,16 @@
 
 | 분야 | 사용한 기술과 도구 |
 | --- | --- |
-| 게임 개발 | Unity · C# · ScriptableObject · Animator |
-| 모바일 서비스 | Unity IAP · Google AdMob · Unity Localization |
-| 서버 연동 | Amazon API Gateway · AWS Lambda · Amazon DynamoDB |
-| 개발 및 협업 | Git · GitHub · VS Code · Claude · Codex |
+| Client | Unity · C# · ScriptableObject · Animator |
+| Mobile | Unity IAP · Google AdMob · Unity Localization |
+| AWS | API Gateway · Lambda · DynamoDB |
+| Tools | Git · GitHub · VS Code · Claude · Codex |
 
 ### 출시한 게임
 
 - **[슛슛 히어로](https://github.com/gkrrywhtk2/ShootShootHero-Portfolio)**　1인 개발 · 전투 시스템, 인앱 결제, 라이브 운영
 - **[AI Farm](https://github.com/gkrrywhtk2/AI-Farm-Portfolio)**　4인 팀 · 팀장, 기획, 로컬 LLM 연동
-- **[햄스런](https://github.com/gkrrywhtk2/HamsRun-Portfolio)**　5인 팀 · 팀장, 캐릭터 조작과 애니메이션
+- **[햄스런](https://github.com/gkrrywhtk2/HamsRun-Portfolio)**　5인 팀 · 팀장, 조작과 애니메이션
 
 <details>
 <summary>플레이 영상과 개발 기록</summary>
